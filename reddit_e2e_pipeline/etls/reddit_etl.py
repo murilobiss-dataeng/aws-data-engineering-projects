@@ -31,8 +31,6 @@ def extract_posts(reddit_instance: Reddit, subreddit: str, time_filter: str, lim
         post = {key: post_dict[key] for key in POST_FIELDS}
         post_lists.append(post)
 
-    print(posts)
-
     return post_lists
 
 
